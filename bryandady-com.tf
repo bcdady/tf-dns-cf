@@ -64,6 +64,12 @@ module "bryandady-com" {
       content = "bryandady-com.pages.dev"
       proxied = true
       type    = "CNAME"
+    },
+    {
+      name    = "google._domainkey"
+      content = "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqjRJUcw2rtPhxDiYwXAdy4DstiUDecbkEe7OVLeG2Vu6BY19UhlFyqB8kXaZ61dGpPCfrSzJMGj0C/ciistM3SVOixbKtiOoywDbD1X3wmLS287QbeagICQsuRdWHgwF15ABUbfts/MbeLkH73IUDO/cTCJg8GrhtRvwyVpKgrKNN3nqhm3Yrrr5+/U/X+hb/nQHBhaURom4HSxdKipBxXV7G7K3yQ8ZIC8tYh+rlbvXOYAEnfstvTxg84K36oE9GC1tCmuGPJ8+trVrsJsnAhyX/v1it35m/wTG4G+wKmc2Yq5Z24x1W3AoudhRc1y0ozKkyrP/Ifrks87qbnlN2QIDAQAB"
+      proxied = true
+      type    = "TXT"
     }
   ]
 }
